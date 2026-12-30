@@ -298,7 +298,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010089D018D18000	We Love Katamari REROLL + Royal Reverie	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01008B1019442000	Piczle Lines 2: Into The Puzzleverse	yes	0.2.3		ue4		Untested		shaders	
 01008B701BEE8000	Stacklands	yes	0.2.3		unity		Untested		shaders	
-01008B900DC0A000	FINAL FANTASY VIII Remastered	yes	0.2.3		custom		Untested		shaders	
+01008B900DC0A000	FINAL FANTASY VIII Remastered	yes	0.2.3		custom		Broken		shaders	Adreno 740 (turnip)
 01008BA02525A000	Dispatch	yes	0.2.3		ue4		Supported		recommend,shaders	Adreno 750 (turnip), Adreno 750 (qualcomm)
 01008BC024FDE000	STEINS;GATE RE:BOOT	yes	0.2.3		custom		1.0.3: Untested, 1.0.4: Experimental		shaders	
 01008C0016544000	Sea of Stars	yes	0.2.3		unity		1.0.45861: Untested, 2.0.59001: Untested, 3.0.60151: Supported		recommend,fps,shaders	Adreno 750 (turnip), Adreno 750 (qualcomm)
